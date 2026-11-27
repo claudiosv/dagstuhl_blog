@@ -1,0 +1,11 @@
+.post-content .callout {
+  background: var(--code-bg);
+  border: 1px solid var(--border);
+  border-left: 4px solid var(--secondary);
+  border-radius: var(--radius);
+  padding: 0.25rem 1.5rem 0.5rem;
+  margin: 1.5rem 0 2rem;
+}
+.post-content .callout h2 {
+  margin-top: 1rem;
+}

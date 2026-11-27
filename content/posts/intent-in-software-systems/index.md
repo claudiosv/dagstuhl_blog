@@ -7,6 +7,7 @@ summary = 'When AI agents write specifications, make design choices and produce 
 ShowToc = true
 +++
 
+{{% callout %}}
 ## Key takeaways
 
 - **Intent is more than a prompt.** It spans business, user, quality, process
@@ -21,6 +22,7 @@ ShowToc = true
   the user.
 - **It is still an open question.** Twelve research questions, a proposed
   three-condition study, and next steps follow below.
+{{% /callout %}}
 
 AI systems increasingly generate specifications, make design decisions and
 write code. That raises an old question in a new form: how do we make sure the
