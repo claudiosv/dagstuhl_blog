@@ -7,6 +7,21 @@ summary = 'When AI agents write specifications, make design choices and produce 
 ShowToc = true
 +++
 
+## Key takeaways
+
+- **Intent is more than a prompt.** It spans business, user, quality, process
+  and design concerns, and it needs an owner and a context.
+- **Design rationale is recorded intent.** Requirements and architecture
+  knowledge already hold much of what agents need.
+- **How much intent you need to capture depends on the system.** Vibe coding
+  can live with vague intent. Critical systems need it explicit, precise and
+  persistent.
+- **Alignment has a direction.** The risk is that agents pull users towards
+  their own or their provider's priorities. Specs should pull agents towards
+  the user.
+- **It is still an open question.** Twelve research questions, a proposed
+  three-condition study, and next steps follow below.
+
 AI systems increasingly generate specifications, make design decisions and
 write code. That raises an old question in a new form: how do we make sure the
 software that comes out still serves what people actually wanted?
