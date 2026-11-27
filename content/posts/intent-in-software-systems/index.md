@@ -238,17 +238,3 @@ artefacts and scenarios:
    same task and review them against the same intent criteria.
 6. **Test persistence.** Use a change task to see whether retained intent and
    rationale help humans and agents revise the system.
-
-## From the whiteboards
-
-The photos below are one representative board per theme.
-
-![Whiteboard S1: meaning of intent and intent specifications.](whiteboard-s1-meaning-of-intent.jpg)
-
-![Whiteboard S2: human-centred intent-driven development.](whiteboard-s2-human-centred-development.jpg)
-
-![Whiteboard S3: requirements knowledge and design rationale.](whiteboard-s3-requirements-and-rationale.jpg)
-
-![Whiteboard S4: systems, complexity, criticality and engineering knowledge.](whiteboard-s4-systems-and-complexity.jpg)
-
-![Whiteboard S5: scenario discussion and the direction of intent alignment.](whiteboard-s5-agent-alignment.jpg)
